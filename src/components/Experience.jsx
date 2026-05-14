@@ -8,7 +8,7 @@ const experiences = [
     period: 'Jul 2025 – Nov 2025',
     type: 'Contract',
     bullets: [
-      'Built an AI-driven quiz platform from scratch supporting 150+ concurrent users — 18 RESTful APIs with Node.js TypeScript on AWS (EC2, RDS, S3)',
+      'Built an AI-driven quiz platform from scratch supporting 150+ concurrent users ',
       'Implemented a RAG pipeline with Gemini embedding models and PostgreSQL + pgvector, improving grounding accuracy and reducing hallucinations',
       'Redis-backed job queue for async grading, cutting API latency by 70% under concurrent submissions',
       '87% test coverage across 96 tests (Jest + Supertest), GitHub Actions CI/CD',
@@ -22,7 +22,7 @@ const experiences = [
     period: 'Dec 2024 – Mar 2025',
     type: 'Internship',
     bullets: [
-      'Product activity monitoring microservice with Spring Boot — batch pipeline processing 100k+ records per run via Spring Scheduler and keyset pagination',
+      'Build an product activity monitoring microservice with Spring Boot',
       'Event-driven alerting pipeline using Kafka, publishing structured alert events to downstream notification services',
       'Redis deduplication (TTL keys + SETNX) reduced redundant alerts by ~70% under concurrent processing',
       'Agile workflow with Jira, PRs, and GitHub Actions CI/CD throughout',
@@ -61,7 +61,7 @@ export default function Experience() {
             transition: 'opacity 0.5s ease 0.05s, transform 0.5s ease 0.05s',
           }}
         >
-          Where I've<br />worked
+          Work Experience
         </h2>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>

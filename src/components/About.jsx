@@ -30,40 +30,21 @@ export default function About() {
               className="display-heading"
               style={{ fontSize: 'clamp(36px, 4.5vw, 56px)' }}
             >
-              Building for<br />
-              production<br />
-              since year one.
+              About Me
             </h2>
 
             <div style={{ color: '#64748b', lineHeight: 1.8, fontSize: 16 }}>
               <p style={{ marginBottom: 16 }}>
-                I'm a final-year Computer Science & Data Science student at the University of Sydney,
-                focused on building systems that are scalable, maintainable, and production-ready — not
-                just demos.
+                Passionate full-stack developer with around 2 years of hands-on experience across internships and real-world projects. Experienced in building AI-powered products, full-stack e-commerce systems, mobile applications, cloud infrastructure, and database systems.
+Passionate about developing scalable AI applications in fast-paced environments and turning ideas into production-ready products.
               </p>
               <p style={{ marginBottom: 16 }}>
-                My core is backend: Spring Boot, Node.js TypeScript, RESTful API design, Kafka message
-                queues, and query optimisation. I'm equally comfortable shipping full-stack features
-                end-to-end with React.
+                
               </p>
               <p style={{ marginBottom: 24 }}>
-                I've worked with AI/LLM pipelines (RAG + Gemini APIs + pgvector), deployed on AWS with
-                Docker and CI/CD, and care deeply about test coverage and system reliability.
+                
               </p>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
-                {[
-                  { val: '42+', label: 'RESTful APIs built' },
-                  { val: '87%', label: 'Test coverage' },
-                  { val: '500+', label: 'Concurrent users' },
-                  { val: 'Jun 2026', label: 'Graduating' },
-                ].map(({ val, label }) => (
-                  <div key={label} style={{ borderTop: '2px solid #0f172a', paddingTop: 12 }}>
-                    <div style={{ fontSize: 26, fontWeight: 800, color: '#0f172a', letterSpacing: '-0.02em' }}>{val}</div>
-                    <div style={{ fontSize: 12, color: '#94a3b8', marginTop: 2 }}>{label}</div>
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
         </div>

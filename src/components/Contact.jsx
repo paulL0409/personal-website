@@ -47,15 +47,11 @@ export default function Contact() {
               >
                 Let's build<br />something<br />great.
               </h2>
-              <p style={{ fontSize: 16, color: '#64748b', lineHeight: 1.75, marginBottom: 36, maxWidth: 380 }}>
-                Graduating Jun 2026 and actively looking for full-time software engineering roles.
-                If you have an opportunity or just want to chat — I'd love to hear from you.
-              </p>
               <a
                 href="mailto:paullin0409@gmail.com"
                 className="btn-dark inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold"
               >
-                Say hello →
+                Contact me →
               </a>
             </div>
 
