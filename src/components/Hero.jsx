@@ -32,19 +32,30 @@ export default function Hero() {
       id="hero"
       style={{
         minHeight: '100vh',
-        background: 'linear-gradient(150deg, #dbeafe 0%, #eff6ff 30%, #f8fafc 65%, #ffffff 100%)',
+        background: '#0a0a0f',
         display: 'flex',
         alignItems: 'center',
         overflow: 'hidden',
         position: 'relative',
       }}
     >
-      {/* Subtle background texture */}
+      {/* Subtle background glow */}
+      <div
+        aria-hidden="true"
+        className="animate-drift"
+        style={{
+          position: 'absolute', inset: 0, pointerEvents: 'none',
+          background: 'radial-gradient(ellipse 55% 45% at 50% 0%, rgba(99,102,241,0.14), transparent), radial-gradient(ellipse 40% 35% at 85% 15%, rgba(56,189,248,0.08), transparent)',
+        }}
+      />
+      {/* Faint grid texture */}
       <div
         aria-hidden="true"
         style={{
-          position: 'absolute', inset: 0, pointerEvents: 'none',
-          background: 'radial-gradient(ellipse 60% 50% at 80% 20%, rgba(59,130,246,0.07), transparent)',
+          position: 'absolute', inset: 0, pointerEvents: 'none', opacity: 0.5,
+          backgroundImage: 'linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px)',
+          backgroundSize: '48px 48px',
+          maskImage: 'radial-gradient(ellipse 70% 60% at 50% 20%, black, transparent)',
         }}
       />
 
@@ -76,18 +87,22 @@ export default function Hero() {
               <div
                 style={{
                   position: 'absolute',
-                  inset: -12,
+                  inset: -14,
                   borderRadius: '50%',
-                  background: 'radial-gradient(circle, rgba(59,130,246,0.18) 0%, transparent 70%)',
+                  background: 'radial-gradient(circle, rgba(99,102,241,0.35) 0%, transparent 70%)',
+                  filter: 'blur(2px)',
                 }}
               />
-              {/* Ring */}
+              {/* Rotating gradient ring */}
               <div
+                className="animate-spin-slow"
                 style={{
                   position: 'absolute',
-                  inset: -4,
+                  inset: -6,
                   borderRadius: '50%',
-                  border: '2px solid rgba(59,130,246,0.2)',
+                  background: 'conic-gradient(from 0deg, #6366f1, #38bdf8, #a855f7, #6366f1)',
+                  WebkitMask: 'radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 3px))',
+                  mask: 'radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 3px))',
                 }}
               />
               {/* Photo */}
@@ -103,8 +118,8 @@ export default function Hero() {
                   display: 'block',
                   position: 'relative',
                   zIndex: 1,
-                  border: '3px solid #ffffff',
-                  boxShadow: '0 20px 60px rgba(15,23,42,0.14)',
+                  border: '3px solid #0a0a0f',
+                  boxShadow: '0 20px 60px rgba(0,0,0,0.5)',
                 }}
               />
               {/* Available badge */}
@@ -117,14 +132,14 @@ export default function Hero() {
                   display: 'flex',
                   alignItems: 'center',
                   gap: 5,
-                  background: '#ffffff',
-                  border: '1px solid #e2e8f0',
+                  background: '#15161d',
+                  border: '1px solid rgba(255,255,255,0.1)',
                   borderRadius: 100,
                   padding: '5px 10px',
-                  boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
+                  boxShadow: '0 4px 16px rgba(0,0,0,0.4)',
                   fontSize: 11,
                   fontWeight: 600,
-                  color: '#16a34a',
+                  color: '#4ade80',
                   whiteSpace: 'nowrap',
                 }}
               >
@@ -132,7 +147,7 @@ export default function Hero() {
                   className="animate-pulse-dot"
                   style={{ width: 6, height: 6, borderRadius: '50%', background: '#22c55e' }}
                 />
-                HI!
+                Open to work
               </div>
             </div>
           </div>
@@ -157,13 +172,13 @@ export default function Hero() {
               animationFillMode: 'forwards',
               fontSize: 'clamp(16px, 2.2vw, 22px)',
               fontWeight: 500,
-              color: '#64748b',
+              color: '#94a3b8',
               textAlign: 'center',
               letterSpacing: '-0.01em',
               marginBottom: 12,
             }}
           >
-            Full Stack Developer
+            Full Stack Engineer
           </p>
 
           {/* ── LOCATION / STUDY ── */}
@@ -172,7 +187,7 @@ export default function Hero() {
             style={{
               animationFillMode: 'forwards',
               fontSize: 14,
-              color: '#94a3b8',
+              color: '#64748b',
               textAlign: 'center',
               marginBottom: 40,
             }}
@@ -240,8 +255,8 @@ export default function Hero() {
           animationFillMode: 'forwards',
         }}
       >
-        <span style={{ fontSize: 10, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#cbd5e1', fontWeight: 600 }}>Scroll</span>
-        <div style={{ width: 1, height: 32, background: 'linear-gradient(to bottom, #cbd5e1, transparent)' }} />
+        <span style={{ fontSize: 10, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#475569', fontWeight: 600 }}>Scroll</span>
+        <div style={{ width: 1, height: 32, background: 'linear-gradient(to bottom, rgba(255,255,255,0.25), transparent)' }} />
       </div>
     </section>
   )

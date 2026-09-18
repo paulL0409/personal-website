@@ -4,7 +4,6 @@ import paulPhoto from '../assets/paul.jpg'
 const links = [
   { label: 'About', href: '#about' },
   { label: 'Experience', href: '#experience' },
-  { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -23,9 +22,9 @@ export default function Navbar() {
     <nav
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-200"
       style={{
-        background: scrolled ? 'rgba(255,255,255,0.95)' : 'transparent',
+        background: scrolled ? 'rgba(10,10,15,0.85)' : 'transparent',
         backdropFilter: scrolled ? 'blur(12px)' : 'none',
-        borderBottom: scrolled ? '1px solid #f1f5f9' : 'none',
+        borderBottom: scrolled ? '1px solid rgba(255,255,255,0.08)' : '1px solid transparent',
       }}
     >
       <div className="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between">
@@ -38,7 +37,7 @@ export default function Navbar() {
               borderRadius: 10,
               overflow: 'hidden',
               flexShrink: 0,
-              border: '1px solid #e2e8f0',
+              border: '1px solid rgba(255,255,255,0.12)',
             }}
           >
             <img
@@ -48,8 +47,8 @@ export default function Navbar() {
             />
           </div>
           <div>
-            <div className="text-sm font-bold" style={{ color: '#0f172a', lineHeight: 1.2 }}>Paul Lin</div>
-            <div className="text-xs" style={{ color: '#94a3b8' }}>Backend-focused Full Stack Developer</div>
+            <div className="text-sm font-bold" style={{ color: '#f1f5f9', lineHeight: 1.2 }}>Paul Lin</div>
+            <div className="text-xs" style={{ color: '#64748b' }}>Full Stack Engineer</div>
           </div>
         </a>
 
@@ -77,7 +76,7 @@ export default function Navbar() {
               key={i}
               className="block w-5 h-0.5 transition-all duration-200"
               style={{
-                background: '#64748b',
+                background: '#94a3b8',
                 transform: menuOpen
                   ? i === 0 ? 'rotate(45deg) translateY(8px)' : i === 2 ? 'rotate(-45deg) translateY(-8px)' : 'none'
                   : 'none',
@@ -89,13 +88,13 @@ export default function Navbar() {
       </div>
 
       {menuOpen && (
-        <div className="md:hidden px-8 pb-6 flex flex-col gap-1" style={{ background: '#ffffff', borderTop: '1px solid #f1f5f9' }}>
+        <div className="md:hidden px-8 pb-6 flex flex-col gap-1" style={{ background: '#0a0a0f', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
           {links.map((l) => (
             <a
               key={l.href}
               href={l.href}
               className="nav-link py-3 border-b"
-              style={{ borderColor: '#f8fafc' }}
+              style={{ borderColor: 'rgba(255,255,255,0.06)' }}
               onClick={() => setMenuOpen(false)}
             >
               {l.label}

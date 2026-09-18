@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 
 const groups = [
-  { label: 'Languages',           color: '#3b82f6', skills: ['JavaScript / TypeScript', 'Java', 'Python', 'SQL'] },
-  { label: 'Frameworks',          color: '#8b5cf6', skills: ['Node.js', 'React', 'Spring Boot', 'Vue.js', 'Flask'] },
-  { label: 'AI & LLM',           color: '#06b6d4', skills: ['RAG', 'Gemini APIs', 'Prompt Engineering', 'pgvector', 'Vector Embeddings', 'Semantic Search'] },
-  { label: 'Databases',           color: '#10b981', skills: ['MySQL', 'PostgreSQL', 'Redis'] },
-  { label: 'Cloud & DevOps',      color: '#f59e0b', skills: ['AWS EC2', 'AWS RDS', 'AWS S3', 'Docker', 'Nginx', 'GitHub Actions', 'Linux'] },
-  { label: 'Messaging & Testing', color: '#ec4899', skills: ['Apache Kafka', 'Redis Queue', 'JUnit', 'Mockito', 'Jest', 'Supertest'] },
+  { label: 'Languages',        skills: ['TypeScript / JavaScript', 'Python', 'Java', 'SQL'] },
+  { label: 'Frameworks',       skills: ['Node.js', 'NestJS', 'Express.js', 'React', 'Next.js', 'Spring Boot'] },
+  { label: 'AI & Agents',      skills: ['LangGraph', 'LangChain', 'RAG', 'OpenAI Realtime', 'Twilio', 'Temporal'] },
+  { label: 'Data & Messaging', skills: ['MySQL', 'PostgreSQL', 'Redis', 'Prisma', 'pgvector', 'Kafka', 'BullMQ'] },
+  { label: 'Cloud & DevOps',   skills: ['AWS', 'Docker', 'Terraform', 'GitHub Actions'] },
 ]
 
 export default function Skills() {
@@ -22,8 +21,14 @@ export default function Skills() {
     return () => obs.disconnect()
   }, [])
 
+  const handleSpotlight = (e) => {
+    const rect = e.currentTarget.getBoundingClientRect()
+    e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`)
+    e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`)
+  }
+
   return (
-    <section id="skills" className="py-28 px-8" style={{ background: '#f8fafc' }} ref={ref}>
+    <section id="skills" className="py-28 px-8" style={{ background: '#0a0a0f' }} ref={ref}>
       <div className="max-w-7xl mx-auto">
         <p
           className="section-label mb-6"
@@ -48,16 +53,17 @@ export default function Skills() {
             <div
               key={g.label}
               className="card-surface card-hover"
+              onMouseMove={handleSpotlight}
               style={{
                 borderRadius: 16,
                 padding: '24px 26px',
-                borderLeft: `3px solid ${g.color}`,
+                borderLeft: '3px solid #6366f1',
                 opacity: visible ? 1 : 0,
                 transform: visible ? 'none' : 'translateY(16px)',
                 transition: `opacity 0.5s ease ${i * 60 + 150}ms, transform 0.5s ease ${i * 60 + 150}ms, box-shadow 0.25s ease, border-color 0.25s ease`,
               }}
             >
-              <p style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: g.color, marginBottom: 14 }}>
+              <p style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#818cf8', marginBottom: 14 }}>
                 {g.label}
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>

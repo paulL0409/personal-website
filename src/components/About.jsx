@@ -14,7 +14,7 @@ export default function About() {
   }, [])
 
   return (
-    <section id="about" className="py-28 px-8" style={{ background: '#ffffff' }} ref={ref}>
+    <section id="about" className="py-28 px-8" style={{ background: '#0a0a0f' }} ref={ref}>
       <div className="max-w-7xl mx-auto">
         <div
           style={{
@@ -33,18 +33,10 @@ export default function About() {
               About Me
             </h2>
 
-            <div style={{ color: '#64748b', lineHeight: 1.8, fontSize: 16 }}>
-              <p style={{ marginBottom: 16 }}>
-                Passionate full-stack developer with around 2 years of hands-on experience across internships and real-world projects. Experienced in building AI-powered products, full-stack e-commerce systems, mobile applications, cloud infrastructure, and database systems.
-Passionate about developing scalable AI applications in fast-paced environments and turning ideas into production-ready products.
+            <div>
+              <p style={{ color: '#94a3b8', lineHeight: 1.8, fontSize: 16 }}>
+                Full stack engineer with 3 years of experience shipping production systems at early-stage startups, from React/NestJS/PostgreSQL applications to AI agent workflows using LangGraph, RAG and pgvector. I've owned features end-to-end, from requirements through deployment on AWS.
               </p>
-              <p style={{ marginBottom: 16 }}>
-                
-              </p>
-              <p style={{ marginBottom: 24 }}>
-                
-              </p>
-
             </div>
           </div>
         </div>

@@ -28,7 +28,7 @@ export default function Contact() {
   }, [])
 
   return (
-    <section id="contact" className="py-28 px-8" style={{ background: '#ffffff' }} ref={ref}>
+    <section id="contact" className="py-28 px-8" style={{ background: '#0d0e15' }} ref={ref}>
       <div className="max-w-7xl mx-auto">
         <div
           style={{
@@ -67,7 +67,7 @@ export default function Contact() {
                     alignItems: 'center',
                     justifyContent: 'space-between',
                     padding: '18px 0',
-                    borderBottom: '1px solid #f1f5f9',
+                    borderBottom: '1px solid rgba(255,255,255,0.08)',
                     textDecoration: 'none',
                     transition: 'opacity 0.15s ease',
                   }}
@@ -75,12 +75,12 @@ export default function Contact() {
                   onMouseLeave={e => e.currentTarget.style.opacity = '1'}
                 >
                   <div>
-                    <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#94a3b8', marginBottom: 3 }}>
+                    <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#64748b', marginBottom: 3 }}>
                       {l.label}
                     </div>
-                    <div style={{ fontSize: 15, fontWeight: 500, color: '#0f172a' }}>{l.value}</div>
+                    <div style={{ fontSize: 15, fontWeight: 500, color: '#f1f5f9' }}>{l.value}</div>
                   </div>
-                  <span style={{ color: '#cbd5e1' }}><ArrowUpRight /></span>
+                  <span style={{ color: '#6366f1' }}><ArrowUpRight /></span>
                 </a>
               ))}
             </div>
