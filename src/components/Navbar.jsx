@@ -61,7 +61,7 @@ export default function Navbar() {
             href="mailto:paullin0409@gmail.com"
             className="btn-dark px-4 py-2 rounded-lg text-sm font-semibold"
           >
-            Hire me
+            Contact me
           </a>
         </div>
 
